@@ -18,15 +18,27 @@ window.SITE = {
   ],
   "bodies": [
     [
-      "juan",
-      "卷"
+      "benji",
+      "本纪"
+    ],
+    [
+      "biao",
+      "表"
+    ],
+    [
+      "zhi",
+      "志"
+    ],
+    [
+      "liezhuan",
+      "列传"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 301 篇目录",
+  "catalogTitle": "共 332 篇目录",
   "readerTabLabel": "篇",
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 301,
+  "totalChapters": 332,
   "totalVolumes": 332,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "纂修近百年，体例谨严，为二十四史殿军。",
