@@ -35,8 +35,9 @@ window.SITE = {
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 332 篇目录",
+  "catalogTitle": "共 332 卷",
   "readerTabLabel": "篇",
+  "zhExtra": 0,
   "seriesTitle": "二十四史深度本体论",
   "totalChapters": 332,
   "totalVolumes": 332,
